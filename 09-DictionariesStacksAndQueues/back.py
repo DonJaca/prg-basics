@@ -16,9 +16,9 @@ while True:
          break
       else:
          print('<-- Going back to a previously visited website')
-         website = ...
-   elif ... != "":
-      ...
+         website = visited_websites.get()
+   elif website != "":
+      False
 
    # print name of website you are currently viewing
    print('You are currently viewing:', website)
